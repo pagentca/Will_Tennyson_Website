@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pagentca.github.io/Will_Tennyson_Website/sitemap.xml
