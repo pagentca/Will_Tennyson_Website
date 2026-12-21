@@ -6,3 +6,11 @@
 Live site: https://pagentca.github.io/Will_Tennyson_Website/
 
 Sitemap: https://pagentca.github.io/Will_Tennyson_Website/sitemap.xml
+
+## Local preview
+
+```
+npm start
+```
+
+Then open http://localhost:3000

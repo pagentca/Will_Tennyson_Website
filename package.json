@@ -1,0 +1,9 @@
+{
+  "name": "will-tennyson-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Will Tennyson discount codes static site",
+  "scripts": {
+    "start": "python3 -m http.server 3000"
+  }
+}
