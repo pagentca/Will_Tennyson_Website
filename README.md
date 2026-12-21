@@ -13,4 +13,4 @@ Sitemap: https://pagentca.github.io/Will_Tennyson_Website/sitemap.xml
 npm start
 ```
 
-Then open http://localhost:3000
+Then open the URL printed in the terminal, usually http://localhost:3000
