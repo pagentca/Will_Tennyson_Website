@@ -1,11 +1,11 @@
 # Will Tennyson discount codes
 
-- [AlgoRX discount code](https://pagentca.github.io/Will_Tennyson_Website/algorx-discount-code/) — **WILL**, 10% off
-- [Prozis discount code](https://pagentca.github.io/Will_Tennyson_Website/prozis-discount-code/) — **TENNY**, 10% off Prozis Supplements
+- [AlgoRX discount code](https://willtennyson.ca/algorx-discount-code/) — **WILL**, 10% off
+- [Prozis discount code](https://willtennyson.ca/prozis-discount-code/) — **TENNY**, 10% off Prozis Supplements
 
-Live site: https://pagentca.github.io/Will_Tennyson_Website/
+Live site: https://willtennyson.ca/
 
-Sitemap: https://pagentca.github.io/Will_Tennyson_Website/sitemap.xml
+Sitemap: https://willtennyson.ca/sitemap.xml
 
 ## Local preview
 
